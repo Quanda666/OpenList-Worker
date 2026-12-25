@@ -174,7 +174,7 @@ pnpm run deploy:worker
 
 🌐 [@GitHub](https://github.com/OpenListTeam) · ✈️ [Telegram 交流群](https://t.me/OpenListTeam) · ✈️ [Telegram 频道](https://t.me/OpenListOfficial)
 
-## 贡献列表
+## 贡献列表-
 
 感谢以下项目及其贡献者：
 
